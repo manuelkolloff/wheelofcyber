@@ -1,54 +1,54 @@
 window.WHEEL_ELEMENTS = [
   {
-    label: "NemesIIS",
-    description: "Microsoft IIS flaws CVE-2026-142748 (NemesIIS), CVE-2026-145705 (IIS2Bleed) and CVE-2026-105519 are under mass attack, with the last exploited as a zero-day. NemesIIS delivers miners, trojans and ransomware; over 266,000 exploitation attempts were recorded in one week.",
-    reference: "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+    label: "CVE-2026-131524",
+    description: "Cisco confirms active exploitation of a CVSS 10.0 pre-auth buffer flaw in the ASA/FTD VPN web server, giving root RCE without a VPN account. Fix already shipped in September 2026 hardening releases; no workaround.",
+    reference: "https://cybersecuritynews.com/cisco-asa-and-ftd-0-day-flaw/"
   },
   {
-    label: "Patch Tuesday Dec 2026",
-    description: "Microsoft's December 2026 Patch Tuesday fixes a record 1,541 vulnerabilities, including 105 critical and four zero-days. The largest Patch Tuesday in Microsoft's history.",
-    reference: "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/"
-  },
-  {
-    label: "CVE-2026-139934",
-    description: "Actively exploited Azure API Management zero-day letting attackers steal API credentials and secrets. Linked to attacks on Norwegian energy firms Equinor and Skagerak Energi; Microsoft urges full credential rotation.",
-    reference: "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/"
+    label: "CVE-2026-151754",
+    description: "Barracuda ESG zero-day: unauthenticated command injection (CVSS 9.2) via email metadata in the web interface. Attackers gained root, wiped logs and persisted; CISA KEV deadline December 20, 2026.",
+    reference: "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/"
   },
   {
     label: "CVE-2026-145693",
-    description: "Microsoft Exchange zero-day enabling XSS attacks against Outlook on the web. A crafted email can run script in a user's OWA session and read or send mail as that user.",
-    reference: "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/"
-  },
-  {
-    label: "CVE-2026-140097",
-    description: "Critical Vite bug (CVSS 9.1) exploited to backdoor dev servers and harvest credentials from AI coding tools like Claude Code, Codex and Gemini CLI. Part of a wider campaign using the Havoc C2 framework.",
-    reference: "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
-  },
-  {
-    label: "GitHub Repo Breach",
-    description: "GitHub confirmed attackers copied about 4,300 private internal repositories from enterprise customers, ~500 more than first reported. TeamPCP claims responsibility and is selling the data.",
-    reference: "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
-  },
-  {
-    label: "Paragon Spyware",
-    description: "Citizen Lab found Paragon mercenary spyware on the iPhone of Thailand's opposition leader Natthaphong Ruengpanyawut during 2026 election campaigning. The implant persisted across restarts and iOS updates.",
-    reference: "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
-  },
-  {
-    label: "Ledger Signing Flaw",
-    description: "Ledger disclosed a private-key flaw in eight apps that drained Bitcoin Taproot accounts, amid confirmed hardware implants in wallets sold via resellers in Germany, Dubai and Southeast Asia. Trezor devices were also hit.",
-    reference: "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+    description: "Exploited CVSS 9.3 zero-day XSS in Outlook on the web on on-premises Exchange Server SE. No permanent patch yet; Microsoft's Emergency Mitigation (CVE-2026-42897) via EOMT is the only protection.",
+    reference: "https://socradar.io/blog/december-2026-patch-tuesday/"
   },
   {
     label: "CVE-2026-123903",
-    description: "VMware vCenter Server flaw (CVSS 9.8, EPSS 86%) added to the CISA KEV catalog. Actively exploited, it is a prime target for virtualization intrusion and ransomware campaigns.",
-    reference: "https://senserva.com/exploited-this-week.html"
+    description: "VMware vCenter vmdir improper authentication (CVSS 9.8), KEV-listed. An AI-assisted actor used a public PoC to gain vCenter SSO admin on an internet-facing appliance in Japan within days of disclosure.",
+    reference: "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
   },
   {
-    label: "CVE-2026-142383",
-    description: "Fortinet FortiWeb vulnerability (CVSS 9.8, EPSS 76%) confirmed exploited in the wild and added to CISA KEV. Edge security appliances are a favored initial access point.",
-    reference: "https://senserva.com/exploited-this-week.html"
+    label: "CVE-2026-142119",
+    description: "ONLYOFFICE Workspace ViewState integrity flaw (CVSS 9.8) on Linux/Mono deployments allows unauthenticated RCE as the service account. Exploited as zero-day; PoC public; KEV-listed.",
+    reference: "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
+  },
+  {
+    label: "CVE-2026-13403",
+    description: "Trellix HX console flaw allows command execution without login; exploited per Dutch NCSC and ENISA. Trellix pushed automated hotfixes covering CVE-2026-13403, CVE-2026-107105 and CVE-2026-107101.",
+    reference: "https://www.trellix.com/trust/security-advisory/"
+  },
+  {
+    label: "CVE-2026-133146",
+    description: "Ping Identity PingAM vulnerability added to the CISA KEV catalog on December 17, 2026, based on evidence of active exploitation; federal patch deadline applies.",
+    reference: "https://shattered.io/cisa-kev-25-exploited-flaws-two-days-pingam-barracuda-drupal-dec-20/"
+  },
+  {
+    label: "KEV-Batch 22",
+    description: "CISA added 22 actively exploited flaws to the KEV catalog on December 16, including IIS2Bleed (CVE-2026-145705), SAP NetWeaver, FortiWeb, Veeam VSPC, F5 BIG-IP and Cisco bugs, most with a December 19 deadline.",
+    reference: "https://securityonline.info/cisa-kev-catalog-22-exploited-flaws-cisco-sap-fortiweb/"
+  },
+  {
+    label: "Alberta Azur",
+    description: "Ransomware group Azur attacked the Canadian province of Alberta; around 350,000 people may be affected, including social insurance numbers, with an active extortion campaign.",
+    reference: "https://socradar.io/data-breach/state-of-alberta-azur-ransomware-update-2026/"
+  },
+  {
+    label: "NemesIIS",
+    description: "NemesIIS campaign exploits Microsoft IIS/.NET flaw CVE-2026-142748 (CVSS 9.8) for initial access, now shifting from reconnaissance to Weaxor ransomware; Deloitte payroll breach exposed 390,000 employees.",
+    reference: "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/"
   }
 ];
 
-window.WHEEL_TARGET = "NemesIIS";
+window.WHEEL_TARGET = "CVE-2026-131524";
