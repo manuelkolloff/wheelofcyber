@@ -140,6 +140,56 @@ h1 {
   color: #fca5a5;
 }
 
+.result-description {
+  max-width: 32rem;
+  margin: 0.75rem auto 0;
+  color: #cbd5e1;
+  line-height: 1.5;
+  text-align: left;
+}
+
+.honorable-mentions {
+  margin-top: 2rem;
+}
+
+.honorable-mentions h2 {
+  margin: 0 0 0.75rem;
+  color: #fbbf24;
+  font-size: 1.1rem;
+}
+
+.honorable-mentions table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  text-align: left;
+}
+
+.honorable-mentions th,
+.honorable-mentions td {
+  padding: 0.65rem;
+  border-bottom: 1px solid #334155;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+
+.honorable-mentions thead th {
+  color: #f8fafc;
+}
+
+.honorable-mentions tbody th {
+  width: 7rem;
+  color: #fbbf24;
+}
+
+.honorable-mentions td {
+  color: #cbd5e1;
+}
+
+[hidden] {
+  display: none;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .wheel-rotor {
     transition-duration: 0.01ms;
