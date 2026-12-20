@@ -5,6 +5,7 @@
   const svg = document.getElementById("wheel");
   const button = document.getElementById("spin-button");
   const result = document.getElementById("result");
+  const resultPanel = document.getElementById("result-panel");
   const resultDescription = document.getElementById("result-description");
   const resultReference = document.getElementById("result-reference");
   const honorableMentions = document.getElementById("honorable-mentions");
@@ -30,6 +31,7 @@
   function showError(message) {
     result.textContent = message;
     result.classList.add("error");
+    resultPanel.hidden = false;
     resultDescription.hidden = true;
     resultReference.hidden = true;
     honorableMentions.hidden = true;
@@ -178,6 +180,7 @@
     spinning = true;
     button.disabled = true;
     result.textContent = "Spinning…";
+    resultPanel.hidden = false;
     resultDescription.hidden = true;
     resultReference.hidden = true;
     resultReference.textContent = "";
