@@ -86,7 +86,7 @@
       "stroke-width": "2",
       "paint-order": "stroke",
       "text-anchor": "start",
-      "dominant-baseline": "middle",
+      "dominant-baseline": "text-before-edge",
       "font-size": elements.length > 6 ? "15" : "20",
       "font-weight": "700",
       "pointer-events": "none"
