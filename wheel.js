@@ -75,14 +75,15 @@
   }
 
   function addLabel(element, angle) {
-    const labelPosition = point(angle, 110);
-    const rotation = angle - 90 + (angle > 180 ? 180 : 0);
+    const labelPosition = point(angle, radius - 16);
+    const flip = angle > 180;
+    const rotation = angle + (flip ? 90 : -90);
     const label = makeSvg("text", {
       x: labelPosition.x,
       y: labelPosition.y,
       transform: `rotate(${rotation} ${labelPosition.x} ${labelPosition.y})`,
       fill: "#0f172a",
-      "text-anchor": "middle",
+      "text-anchor": flip ? "start" : "end",
       "dominant-baseline": "middle",
       "font-size": elements.length > 6 ? "15" : "20",
       "font-weight": "700",
