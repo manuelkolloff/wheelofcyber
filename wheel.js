@@ -75,14 +75,17 @@
   }
 
   function addLabel(element, angle) {
-    const labelPosition = point(angle, radius - 16);
+    const labelPosition = point(angle, radius + 12);
     const flip = angle > 180;
     const rotation = angle + (flip ? 90 : -90);
     const label = makeSvg("text", {
       x: labelPosition.x,
       y: labelPosition.y,
       transform: `rotate(${rotation} ${labelPosition.x} ${labelPosition.y})`,
-      fill: "#0f172a",
+      fill: "#f8fafc",
+      stroke: "#0f172a",
+      "stroke-width": "2",
+      "paint-order": "stroke",
       "text-anchor": flip ? "start" : "end",
       "dominant-baseline": "middle",
       "font-size": elements.length > 6 ? "15" : "20",
@@ -134,7 +137,7 @@
     window.setTimeout(() => {
       spinning = false;
       button.disabled = false;
-      result.textContent = `Landed on: ${target}`;
+      result.textContent = `Today's doomsday scenario is: ${target}`;
     }, 4100);
   });
 })();
