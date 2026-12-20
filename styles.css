@@ -132,8 +132,15 @@ h1 {
 .result {
   min-height: 1.5em;
   margin: 1.25rem 0 0;
+  padding: 1rem;
+  border: 2px solid #fbbf24;
+  border-radius: 0.75rem;
   color: #fbbf24;
   font-weight: 700;
+}
+
+.result:empty {
+  display: none;
 }
 
 .result.error {
@@ -146,6 +153,20 @@ h1 {
   color: #cbd5e1;
   line-height: 1.5;
   text-align: left;
+}
+
+.result-reference {
+  max-width: 32rem;
+  margin: 0.5rem auto 0;
+  text-align: left;
+}
+
+.reference-link {
+  display: block;
+  margin-top: 0.35rem;
+  color: #fbbf24;
+  font-weight: 700;
+  text-underline-offset: 0.2em;
 }
 
 .honorable-mentions {
