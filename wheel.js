@@ -5,6 +5,9 @@
   const svg = document.getElementById("wheel");
   const button = document.getElementById("spin-button");
   const result = document.getElementById("result");
+  const resultDescription = document.getElementById("result-description");
+  const honorableMentions = document.getElementById("honorable-mentions");
+  const honorableMentionsBody = document.getElementById("honorable-mentions-body");
   const namespace = "http://www.w3.org/2000/svg";
   const colors = [
     "#f87171",
@@ -26,6 +29,8 @@
   function showError(message) {
     result.textContent = message;
     result.classList.add("error");
+    resultDescription.hidden = true;
+    honorableMentions.hidden = true;
     button.disabled = true;
   }
 
@@ -33,18 +38,31 @@
     !Array.isArray(elements) ||
     elements.length === 0 ||
     elements.length > 10 ||
-    elements.some((element) => typeof element !== "string" || element.trim() === "")
+    elements.some((element) =>
+      typeof element !== "object" ||
+      element === null ||
+      typeof element.label !== "string" ||
+      element.label.trim() === "" ||
+      typeof element.description !== "string" ||
+      element.description.trim() === ""
+    )
   ) {
-    showError("Configure 1–10 non-empty elements in wheel-elements.js.");
+    showError("Configure 1–10 elements with labels and descriptions in wheel-elements.js.");
     return;
   }
 
-  if (typeof target !== "string" || !elements.includes(target)) {
-    showError("Set WHEEL_TARGET to one of the configured elements.");
+  if (typeof target !== "string") {
+    showError("Set WHEEL_TARGET to one of the configured element labels.");
     return;
   }
 
-  const targetIndex = elements.indexOf(target);
+  const targetIndex = elements.findIndex((element) => element.label === target);
+  if (targetIndex === -1) {
+    showError("Set WHEEL_TARGET to one of the configured element labels.");
+    return;
+  }
+
+  const targetElement = elements[targetIndex];
   const segmentAngle = 360 / elements.length;
 
   function point(angle, distance) {
@@ -89,8 +107,28 @@
       "font-weight": "700",
       "pointer-events": "none"
     });
-    label.textContent = element;
+    label.textContent = element.label;
     svg.appendChild(label);
+  }
+
+  function showHonorableMentions() {
+    honorableMentionsBody.textContent = "";
+    elements.forEach((element, index) => {
+      if (index === targetIndex) {
+        return;
+      }
+
+      const row = document.createElement("tr");
+      const label = document.createElement("th");
+      label.scope = "row";
+      label.textContent = element.label;
+      const description = document.createElement("td");
+      description.textContent = element.description;
+      row.appendChild(label);
+      row.appendChild(description);
+      honorableMentionsBody.appendChild(row);
+    });
+    honorableMentions.hidden = false;
   }
 
   if (elements.length === 1) {
@@ -122,6 +160,8 @@
     spinning = true;
     button.disabled = true;
     result.textContent = "Spinning…";
+    resultDescription.hidden = true;
+    honorableMentions.hidden = true;
 
     const targetCenter = (targetIndex + 0.5) * segmentAngle;
     const desiredModulo = (360 - (targetCenter % 360)) % 360;
@@ -133,7 +173,10 @@
     window.setTimeout(() => {
       spinning = false;
       button.disabled = false;
-      result.textContent = `Today's Doomsday scenario is: ${target}`;
+      result.textContent = `Today's Doomsday scenario is: ${targetElement.label}`;
+      resultDescription.textContent = targetElement.description;
+      resultDescription.hidden = false;
+      showHonorableMentions();
     }, 4100);
   });
 })();
