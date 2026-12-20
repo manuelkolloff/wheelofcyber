@@ -52,7 +52,7 @@ h1 {
 
 .wheel-shell {
   position: relative;
-  width: min(82vw, 30rem);
+  width: min(90vw, 34rem);
   max-width: 100%;
   aspect-ratio: 1;
   margin: 2rem auto;
