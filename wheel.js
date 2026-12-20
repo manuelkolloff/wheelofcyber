@@ -77,7 +77,7 @@
   function addLabel(element, angle) {
     const labelPosition = point(angle, 110);
     const flip = angle > 90 && angle < 270;
-    const rotation = angle + (flip ? 180 : 0);
+    const rotation = angle + 90 + (flip ? 180 : 0);
     const label = makeSvg("text", {
       x: labelPosition.x,
       y: labelPosition.y,
