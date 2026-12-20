@@ -6,6 +6,7 @@
   const button = document.getElementById("spin-button");
   const result = document.getElementById("result");
   const resultDescription = document.getElementById("result-description");
+  const resultReference = document.getElementById("result-reference");
   const honorableMentions = document.getElementById("honorable-mentions");
   const honorableMentionsBody = document.getElementById("honorable-mentions-body");
   const namespace = "http://www.w3.org/2000/svg";
@@ -30,6 +31,7 @@
     result.textContent = message;
     result.classList.add("error");
     resultDescription.hidden = true;
+    resultReference.hidden = true;
     honorableMentions.hidden = true;
     button.disabled = true;
   }
@@ -44,10 +46,12 @@
       typeof element.label !== "string" ||
       element.label.trim() === "" ||
       typeof element.description !== "string" ||
-      element.description.trim() === ""
+      element.description.trim() === "" ||
+      typeof element.reference !== "string" ||
+      element.reference.trim() === ""
     )
   ) {
-    showError("Configure 1–10 elements with labels and descriptions in wheel-elements.js.");
+    showError("Configure 1–10 elements with labels, descriptions, and references in wheel-elements.js.");
     return;
   }
 
@@ -111,6 +115,17 @@
     svg.appendChild(label);
   }
 
+  function makeReferenceLink(element) {
+    const link = document.createElement("a");
+    link.href = element.reference;
+    link.textContent = "Reference";
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    link.className = "reference-link";
+    link.setAttribute("aria-label", `Reference for ${element.label}`);
+    return link;
+  }
+
   function showHonorableMentions() {
     honorableMentionsBody.textContent = "";
     elements.forEach((element, index) => {
@@ -123,7 +138,10 @@
       label.scope = "row";
       label.textContent = element.label;
       const description = document.createElement("td");
-      description.textContent = element.description;
+      const descriptionText = document.createElement("span");
+      descriptionText.textContent = element.description;
+      description.appendChild(descriptionText);
+      description.appendChild(makeReferenceLink(element));
       row.appendChild(label);
       row.appendChild(description);
       honorableMentionsBody.appendChild(row);
@@ -161,6 +179,8 @@
     button.disabled = true;
     result.textContent = "Spinning…";
     resultDescription.hidden = true;
+    resultReference.hidden = true;
+    resultReference.textContent = "";
     honorableMentions.hidden = true;
 
     const targetCenter = (targetIndex + 0.5) * segmentAngle;
@@ -176,6 +196,9 @@
       result.textContent = `Today's Doomsday scenario is: ${targetElement.label}`;
       resultDescription.textContent = targetElement.description;
       resultDescription.hidden = false;
+      resultReference.textContent = "";
+      resultReference.appendChild(makeReferenceLink(targetElement));
+      resultReference.hidden = false;
       showHonorableMentions();
     }, 4100);
   });
