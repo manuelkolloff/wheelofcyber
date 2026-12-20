@@ -1,54 +1,54 @@
 window.WHEEL_ELEMENTS = [
   {
-    label: "CVE-2026-131524",
-    description: "CVSS 10.0 flaw in Cisco Secure Firewall ASA/FTD VPN web server under active exploitation since November. Allows unauthenticated root RCE on ~132,000 exposed hosts. Added to CISA KEV December 16, 2026.",
-    reference: "https://www.infosecurity-magazine.com/news/critical-cisco-vulnerability/"
+    label: "NemesIIS",
+    description: "Microsoft IIS flaws CVE-2026-142748 (NemesIIS), CVE-2026-145705 (IIS2Bleed) and CVE-2026-105519 are under mass attack, with the last exploited as a zero-day. NemesIIS delivers miners, trojans and ransomware; over 266,000 exploitation attempts were recorded in one week.",
+    reference: "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
   },
   {
-    label: "NemesIIS",
-    description: "Wormable IIS/ASP.NET vulnerability (CVE-2026-142748) spreading like a worm since December 2026. Already breached Trend Micro, a cybersecurity firm, leaking customer data.",
-    reference: "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/"
+    label: "Patch Tuesday Dec 2026",
+    description: "Microsoft's December 2026 Patch Tuesday fixes a record 1,541 vulnerabilities, including 105 critical and four zero-days. The largest Patch Tuesday in Microsoft's history.",
+    reference: "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/"
+  },
+  {
+    label: "CVE-2026-139934",
+    description: "Actively exploited Azure API Management zero-day letting attackers steal API credentials and secrets. Linked to attacks on Norwegian energy firms Equinor and Skagerak Energi; Microsoft urges full credential rotation.",
+    reference: "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/"
   },
   {
     label: "CVE-2026-145693",
-    description: "Microsoft Exchange Server zero-day under active attack with no patch available. Allows attackers to execute arbitrary code via OWA. Microsoft urges immediate mitigation.",
-    reference: "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/"
+    description: "Microsoft Exchange zero-day enabling XSS attacks against Outlook on the web. A crafted email can run script in a user's OWA session and read or send mail as that user.",
+    reference: "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/"
   },
   {
-    label: "CVE-2026-110264",
-    description: "CVSS 10.0 unauthenticated RCE in GitLab's regex compiler affecting all self-managed versions back to 7.0 (2014). Integer overflow in Onigmo engine allows arbitrary code execution.",
-    reference: "https://thehackernews.com/2026/10/critical-gitlab-flaw-cvss-100-could.html"
+    label: "CVE-2026-140097",
+    description: "Critical Vite bug (CVSS 9.1) exploited to backdoor dev servers and harvest credentials from AI coding tools like Claude Code, Codex and Gemini CLI. Part of a wider campaign using the Havoc C2 framework.",
+    reference: "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
   },
   {
-    label: "CVE-2026-125690",
-    description: "CVSS 10.0 unauthenticated RCE in TeamViewer Remote, Tensor, and ONE disclosed December 7, 2026. Remote access tools are prime targets for initial access and lateral movement.",
-    reference: "https://aviatrix.ai/threat-research-center/teamviewer-cvss-10-rce-vulnerability-2026-125690/"
+    label: "GitHub Repo Breach",
+    description: "GitHub confirmed attackers copied about 4,300 private internal repositories from enterprise customers, ~500 more than first reported. TeamPCP claims responsibility and is selling the data.",
+    reference: "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
   },
   {
-    label: "Ni8mare",
-    description: "CVE-2026-21858 (CVSS 10.0) in n8n workflow automation allows unauthenticated file read, auth bypass, and full RCE. 26,512 exposed instances found by Censys.",
-    reference: "https://thehackernews.com/2026/01/critical-n8n-vulnerability-cvss-100.html"
+    label: "Paragon Spyware",
+    description: "Citizen Lab found Paragon mercenary spyware on the iPhone of Thailand's opposition leader Natthaphong Ruengpanyawut during 2026 election campaigning. The implant persisted across restarts and iOS updates.",
+    reference: "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
   },
   {
-    label: "Veeam RCE",
-    description: "CVE-2026-58072 and CVE-2026-58073 in Veeam Service Provider Console allow path traversal and auth bypass leading to RCE. Added to CISA KEV December 16, 2026.",
-    reference: "https://www.veeam.com/kb4893"
+    label: "Ledger Signing Flaw",
+    description: "Ledger disclosed a private-key flaw in eight apps that drained Bitcoin Taproot accounts, amid confirmed hardware implants in wallets sold via resellers in Germany, Dubai and Southeast Asia. Trezor devices were also hit.",
+    reference: "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
   },
   {
-    label: "CVE-2025-42884",
-    description: "SAP NetWeaver JNDI injection flaw actively exploited in the wild since 2026. Allows unauthenticated attackers to execute code with root privileges on enterprise SAP instances.",
-    reference: "https://www.securityweek.com/sap-netweaver-cve-2025-42884-exploited-in-attacks/"
+    label: "CVE-2026-123903",
+    description: "VMware vCenter Server flaw (CVSS 9.8, EPSS 86%) added to the CISA KEV catalog. Actively exploited, it is a prime target for virtualization intrusion and ransomware campaigns.",
+    reference: "https://senserva.com/exploited-this-week.html"
   },
   {
-    label: "UK Retail Breaches",
-    description: "Wave of cyberattacks hit UK retailers including The Range, Wilko, Homebase, Tesco, and Sainsbury's in December 2026. Over 3,270 incidents reported to the ICO.",
-    reference: "https://www.computerweekly.com/news/366524362/More-UK-retailers-swamped-by-wave-of-breaches"
-  },
-  {
-    label: "Akira Takedown",
-    description: "International law enforcement operation seized servers and domains of the Akira ransomware group in December 2026, disrupting one of the most prolific ransomware operations.",
-    reference: "https://www.bleepingcomputer.com/news/security/akira-ransomware-seized-servers-domains-in-global-takedown/"
+    label: "CVE-2026-142383",
+    description: "Fortinet FortiWeb vulnerability (CVSS 9.8, EPSS 76%) confirmed exploited in the wild and added to CISA KEV. Edge security appliances are a favored initial access point.",
+    reference: "https://senserva.com/exploited-this-week.html"
   }
 ];
 
-window.WHEEL_TARGET = "CVE-2026-131524";
+window.WHEEL_TARGET = "NemesIIS";
