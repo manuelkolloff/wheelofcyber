@@ -115,8 +115,7 @@
     addLabel(element, (index + 0.5) * segmentAngle);
   });
 
-  svg.setAttribute("aria-label", `Wheel with ${elements.length} elements. Target: ${target}`);
-  result.textContent = `Target: ${target}`;
+  svg.setAttribute("aria-label", `Wheel with ${elements.length} elements`);
 
   button.addEventListener("click", () => {
     if (spinning) {
@@ -137,7 +136,7 @@
     window.setTimeout(() => {
       spinning = false;
       button.disabled = false;
-      result.textContent = `Today's doomsday scenario is: ${target}`;
+      result.textContent = `Today's Doomsday scenario is: ${target}`;
     }, 4100);
   });
 })();
