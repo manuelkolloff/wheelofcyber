@@ -3,22 +3,27 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hello World</title>
-  <style>
-    body {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      height: 100vh;
-      margin: 0;
-      font-family: sans-serif;
-      background: #0f172a;
-      color: #f8fafc;
-    }
-    h1 { font-size: 3rem; }
-  </style>
+  <title>Wheel of Fortune</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <h1>Hello, World!</h1>
+  <main class="page">
+    <section class="wheel-card" aria-labelledby="page-title">
+      <p class="eyebrow">Spin &amp; win</p>
+      <h1 id="page-title">Wheel of Fortune</h1>
+      <p class="intro">The wheel always lands on the configured target.</p>
+      <div class="wheel-shell">
+        <div id="wheel-rotor" class="wheel-rotor">
+          <svg id="wheel" viewBox="0 0 400 400" role="img" aria-label="Wheel of fortune"></svg>
+        </div>
+        <div class="pointer" aria-hidden="true"></div>
+        <div class="hub" aria-hidden="true"></div>
+      </div>
+      <button id="spin-button" class="spin-button" type="button">Spin the wheel</button>
+      <p id="result" class="result" role="status" aria-live="polite">Loading wheel…</p>
+    </section>
+  </main>
+  <script src="wheel-elements.js"></script>
+  <script src="wheel.js"></script>
 </body>
 </html>
