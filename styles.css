@@ -52,7 +52,7 @@ h1 {
 
 .wheel-shell {
   position: relative;
-  width: min(82vw, 24rem);
+  width: min(82vw, 30rem);
   max-width: 100%;
   aspect-ratio: 1;
   margin: 2rem auto;
@@ -76,7 +76,7 @@ h1 {
 .pointer {
   position: absolute;
   z-index: 2;
-  top: -0.75rem;
+  top: calc(14% - 2rem);
   left: 50%;
   width: 0;
   height: 0;
