@@ -1,54 +1,54 @@
 window.WHEEL_ELEMENTS = [
   {
-    "label": "CVE-2026-120017",
-    "description": "CVSS-10.0-Flaw in SAP NetWeaver SAML 2.0 SP: unauthenticated attackers forge logins as any user, including admin. Patch seit 10. November, aktive Ausnutzung seit Mitte Dezember, KEV-Aufnahme am 16. Dezember mit Frist 19. Dezember.",
-    "reference": "https://ceoeconomy.com/article/hackers-actively-exploit-maximum-severity-sap-netweaver-flaw-weeks-aft"
+    "label": "CVE-2026-131524",
+    "description": "CVSS 10.0 VPN web server RCE in Cisco Secure Firewall ASA and FTD: unauthenticated attackers run code as root. Actively exploited, CISA KEV listing on Dec 16, no workaround available; Cisco advisory cisco-sa-asaftd-vpn-rce-r4rHZ4QV.",
+    "reference": "https://www.hitcommunications.com/en-us/blog/cisco-asa-ftd-cve-2026-131524-vpn-rce-patch"
+  },
+  {
+    "label": "CVE-2026-142748",
+    "description": "NemesIIS: self-spreading worm exploits the critical classic ASP.NET RCE flaw (patched Dec 8) against internet-facing IIS servers. Thousands of servers compromised, ransomware (.sorry, Mallox) follows; patch plus reboot and machine key rotation required.",
+    "reference": "https://shattered.io/nemesiis-worm-confirmed-seven-days-after-dec-8-patch-iis-aspnet-dec-19/"
+  },
+  {
+    "label": "CVE-2026-145705",
+    "description": "IIS2Bleed: HTTP.sys out-of-bounds read in Windows lets attackers steal ASP.NET machineKeys via crafted HTTP/2 or HTTP/3 range requests. Microsoft confirmed exploitation evidence on Dec 16; CISA KEV listing the same day.",
+    "reference": "https://www.xalgorix.com/blog/weekly-appsec-threat-digest-dec-11-18-2026"
+  },
+  {
+    "label": "CVE-2026-145459",
+    "description": "Apple iOS zero-day in MobileBackup actively exploited: arbitrary code execution via crafted SQLite database. Fixed in iOS/iPadOS 27.3.1 released Dec 21; users should reboot after updating.",
+    "reference": "https://securityonline.info/apple-ios-zero-day-cve-2026-145459-exploited/"
+  },
+  {
+    "label": "CVE-2026-140097",
+    "description": "Vite dev server flaw (CVSS 9.1) exploited to plant backdoors stealing Claude Code, Codex, Gemini CLI tokens, cloud secrets and SSH keys. Only exploitable when the dev server is network-exposed; CISA KEV listing on Dec 11.",
+    "reference": "https://cybersecuritynews.com/critical-vite-flaw-exploited/"
   },
   {
     "label": "CVE-2026-151754",
-    "description": "OS command injection in Barracuda ESG (fixed in 9.4.0.033), unauthenticated via unauthentifizierten mail-log-endpoint. Zero-day exploitation confirmed by Mandiant; CISA added it to KEV on Dec 18.",
-    "reference": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/"
+    "description": "Unauthenticated OS command injection in Barracuda Email Security Gateway (CVSS 9.2) grants root, persistent files and log deletion. Barracuda confirmed exploitation of a limited number of appliances; fixed in 9.3.0.35057 or later.",
+    "reference": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
   },
   {
-    "label": "CVE-2026-156441",
-    "description": "Critical CatDV Server zero-day (CVSS 9.1), versions before 10.8.1, allows remote attackers to create admin accounts. Actively exploited in a confirmed customer incident; vendor Quantum disclosed on Dec 21.",
-    "reference": "https://mallory.ai/stories/01a2968e-76b4-72a9-826b-abd4f14c0cc9"
+    "label": "CVE-2026-142383",
+    "description": "Attackers exploit a critical FortiWeb flaw to plant rogue admin backdoors that survive patching and upgrades. Fortinet has released fixes; post-patch compromise checks on FortiWeb appliances are advised.",
+    "reference": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
   },
   {
     "label": "Mitel MiCollab",
-    "description": "CISA added eight exploited Mitel MiCollab/MiVB SVI flaws (incl. CVE-2026-146868, CVSS 9.9 arbitrary file upload to RCE) to KEV. Mitel detailed them in advisory MISA-2026-0015, revision 3.0 on Dec 17.",
-    "reference": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/"
+    "description": "CISA added eight actively exploited Mitel MiCollab flaws (incl. command injection and file upload RCE) plus two Acronis Backup plugin bugs to KEV on Dec 18. Fixes in MiCollab 10.3 HF1; Mitel advisory MISA-2026-0015 confirms exploitation.",
+    "reference": "https://www.ipcrime.com/2026/12/18/cisa-kev-2026-12-18-10-exploited-vulnerabilities"
   },
   {
-    "label": "CVE-2026-133146",
-    "description": "Ping Identity PingAM flaw (CVSS 9.5): username matching a reserved identity grants temporary elevated access on unhardened self-hosted deployments with self-service registration. Added to KEV Dec 17.",
-    "reference": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+    "label": "Fnac Darty",
+    "description": "France's largest electronics retailer disclosed a cyberattack on Dec 21 that may have exposed customer contact data via an application vulnerability. Paris prosecutor's cybercrime unit is investigating; follows an E. Leclerc incident a day earlier.",
+    "reference": "news-afp-20261221-5d1f5949"
   },
   {
-    "label": "Drupal JSON:API",
-    "description": "Actively exploited Drupal Core vulnerability fixed in 10.6.24, 11.4.15, 11.5.1 and 12.0.1; JSON:API module can be uninstalled as interim mitigation. Added to KEV alongside PingAM and Barracuda ESG.",
-    "reference": "https://cybersecuritynews.com/cisa-warns-of-three-actively-exploited-flaws/"
-  },
-  {
-    "label": "Microsoft IIS",
-    "description": "Two actively exploited IIS flaws in December, including a second out-of-band emergency update on Dec 10 (CVE-2026-105519, CVSS 8.1). Microsoft also observed a worm spreading through exposed IIS servers; patching requires a reboot.",
-    "reference": "https://securityonline.info/most-exploited-cves-2026/"
-  },
-  {
-    "label": "Acronis Backup",
-    "description": "CISA added two exploited Acronis Backup plugin flaws for cPanel/WHM to the KEV catalog after reports of active exploitation.",
-    "reference": "https://news.lavx.hu/article/cisa-adds-two-exploited-acronis-backup-plugin-flaws-to-kev-catalog"
-  },
-  {
-    "label": "Renfe",
-    "description": "Spanish state rail operator Renfe confirmed a cyberattack that exposed customers' personal data (Dec 19-20), part of a broader wave of incidents on transport and public-sector organizations.",
-    "reference": "news-afp-20261219-b04da934"
-  },
-  {
-    "label": "Australia Home Affairs",
-    "description": "Cyberattack on Australia's Department of Home Affairs (Dec 20); more than 90 Australian organizations reported hit in December per IronSights, including Aldi and Monash IVF.",
-    "reference": "news-afp-20261220-11981dd0"
+    "label": "ECB bank attacks",
+    "description": "ECB warns cyberattacks on European financial institutions doubled in 2026 (90 incidents reported) and advises households to keep emergency cash. Supervisor links the rise to AI-accelerated attacks and calls for a dedicated EU cyber authority.",
+    "reference": "news-afp-20261221-2b3d572c"
   }
 ];
 
-window.WHEEL_TARGET = "CVE-2026-120017";
+window.WHEEL_TARGET = "CVE-2026-131524";
