@@ -1,53 +1,53 @@
 window.WHEEL_ELEMENTS = [
   {
-    "label": "CVE-2026-131524",
-    "description": "CVSS 10.0 VPN web server RCE in Cisco Secure Firewall ASA and FTD: unauthenticated attackers run code as root. Actively exploited, CISA KEV listing on Dec 16, no workaround available; Cisco advisory cisco-sa-asaftd-vpn-rce-r4rHZ4QV.",
-    "reference": "https://www.hitcommunications.com/en-us/blog/cisco-asa-ftd-cve-2026-131524-vpn-rce-patch"
+    label: "CVE-2026-131524",
+    description: "Cisco warns of a maximum-severity (CVSS 10.0) pre-auth RCE in Secure Firewall ASA/FTD VPN web server, actively exploited since November 2026. Fixes were shipped via the September 2026 hardening advisory.",
+    reference: "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
   },
   {
-    "label": "CVE-2026-142748",
-    "description": "NemesIIS: self-spreading worm exploits the critical classic ASP.NET RCE flaw (patched Dec 8) against internet-facing IIS servers. Thousands of servers compromised, ransomware (.sorry, Mallox) follows; patch plus reboot and machine key rotation required.",
-    "reference": "https://shattered.io/nemesiis-worm-confirmed-seven-days-after-dec-8-patch-iis-aspnet-dec-19/"
+    label: "CVE-2026-145459",
+    description: "Apple patches an exploited iOS/iPadOS zero-day (SQL injection in MobileBackup) used in highly targeted, spyware-style attacks against civil society. Fixed in iOS/iPadOS 27.3.1; CISA added it to KEV on Dec 22.",
+    reference: "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/"
   },
   {
-    "label": "CVE-2026-145705",
-    "description": "IIS2Bleed: HTTP.sys out-of-bounds read in Windows lets attackers steal ASP.NET machineKeys via crafted HTTP/2 or HTTP/3 range requests. Microsoft confirmed exploitation evidence on Dec 16; CISA KEV listing the same day.",
-    "reference": "https://www.xalgorix.com/blog/weekly-appsec-threat-digest-dec-11-18-2026"
+    label: "CVE-2026-138442",
+    description: "ServiceNow AI Platform unsafe reflection vulnerability added to CISA KEV on Dec 22 after confirmed in-the-wild exploitation. US federal remediation deadline is Dec 25.",
+    reference: "https://www.ipcrime.com/2026/12/22/cisa-kev-2026-12-22-2-exploited-vulnerabilities"
   },
   {
-    "label": "CVE-2026-145459",
-    "description": "Apple iOS zero-day in MobileBackup actively exploited: arbitrary code execution via crafted SQLite database. Fixed in iOS/iPadOS 27.3.1 released Dec 21; users should reboot after updating.",
-    "reference": "https://securityonline.info/apple-ios-zero-day-cve-2026-145459-exploited/"
+    label: "Storm-3429 / Ivanti ITSM",
+    description: "Microsoft links an AI-assisted campaign (Storm-3429) to stolen Ivanti ITSM integration credentials used against Microsoft 365/Entra tenants. Ivanti suspended its cloud ITSM service to contain the incident.",
+    reference: "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
   },
   {
-    "label": "CVE-2026-140097",
-    "description": "Vite dev server flaw (CVSS 9.1) exploited to plant backdoors stealing Claude Code, Codex, Gemini CLI tokens, cloud secrets and SSH keys. Only exploitable when the dev server is network-exposed; CISA KEV listing on Dec 11.",
-    "reference": "https://cybersecuritynews.com/critical-vite-flaw-exploited/"
+    label: "CVE-2026-120017",
+    description: "Max-severity (CVSS 10.0) SAML 2.0 authentication bypass in SAP NetWeaver AS ABAP, under automated exploitation detected by Onapsis. Added to CISA KEV Dec 16; fix in SAP Security Note 3849308.",
+    reference: "https://pasqualepillitteri.it/en/news/44695/sap-netweaver-saml-flaw-cve-2026-120017-exploited"
   },
   {
-    "label": "CVE-2026-151754",
-    "description": "Unauthenticated OS command injection in Barracuda Email Security Gateway (CVSS 9.2) grants root, persistent files and log deletion. Barracuda confirmed exploitation of a limited number of appliances; fixed in 9.3.0.35057 or later.",
-    "reference": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
+    label: "Mitel MiCollab",
+    description: "Mitel details eight exploited MiCollab/MiVB SVI flaws, including an arbitrary file upload RCE (CVE-2026-146868, CVSS 9.9) and pre-auth command injection (CVE-2026-146888). CISA added all eight to KEV.",
+    reference: "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/"
   },
   {
-    "label": "CVE-2026-142383",
-    "description": "Attackers exploit a critical FortiWeb flaw to plant rogue admin backdoors that survive patching and upgrades. Fortinet has released fixes; post-patch compromise checks on FortiWeb appliances are advised.",
-    "reference": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
+    label: "CVE-2026-152654",
+    description: "SonicWall patches a critical (CVSS 9.8) management API authentication bypass in SMA 1000 Series firmware 12.4.x. Exploitation attempts have been observed; upgrade to the provided platform hotfix.",
+    reference: "https://cve.armis.com/CVE-2026-152654"
   },
   {
-    "label": "Mitel MiCollab",
-    "description": "CISA added eight actively exploited Mitel MiCollab flaws (incl. command injection and file upload RCE) plus two Acronis Backup plugin bugs to KEV on Dec 18. Fixes in MiCollab 10.3 HF1; Mitel advisory MISA-2026-0015 confirms exploitation.",
-    "reference": "https://www.ipcrime.com/2026/12/18/cisa-kev-2026-12-18-10-exploited-vulnerabilities"
+    label: "CVE-2026-52910",
+    description: "Linux kernel race condition in BPF reuseport (use-after-free) enables local root code execution; targeted in LLM-assisted attacks against Ubuntu 24.04 per CrowdStrike. Added to CISA KEV with forensic triage required.",
+    reference: "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/"
   },
   {
-    "label": "Fnac Darty",
-    "description": "France's largest electronics retailer disclosed a cyberattack on Dec 21 that may have exposed customer contact data via an application vulnerability. Paris prosecutor's cybercrime unit is investigating; follows an E. Leclerc incident a day earlier.",
-    "reference": "news-afp-20261221-5d1f5949"
+    label: "SafePay vs Apple",
+    description: "Ransomware group SafePay claims a breach of Apple, alleging theft of internal blueprints and records, and threatens mass leaks. Apple has not confirmed the claim; earlier claims involved supplier compromises.",
+    reference: "https://appleinsider.com/articles/26/12/22/hackers-extorting-apple-threaten-mass-leaks-if-they-arent-paid"
   },
   {
-    "label": "ECB bank attacks",
-    "description": "ECB warns cyberattacks on European financial institutions doubled in 2026 (90 incidents reported) and advises households to keep emergency cash. Supervisor links the rise to AI-accelerated attacks and calls for a dedicated EU cyber authority.",
-    "reference": "news-afp-20261221-2b3d572c"
+    label: "Yazio Breach",
+    description: "German nutrition app Yazio reports a data breach affecting 26.5 million users. Notification to users went out Dec 22; scope of exposed fields per company statement.",
+    reference: "https://securityaffairs.com/206212/data-breach/yazio-data-breach-impacts-26-5-million-users.html"
   }
 ];
 
